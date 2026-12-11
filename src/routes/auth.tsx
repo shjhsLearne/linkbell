@@ -132,7 +132,7 @@ function FirstAccountForm() {
   const [confirm, setConfirm] = useState("");
 
   const mutation = useMutation({
-    mutationFn: createFirst,
+    mutationFn: (input: { username: string; password: string }) => createFirst({ data: input }),
     onSuccess: async (result, variables) => {
       if (!result.ok) {
         toast.error(result.error);
@@ -140,7 +140,7 @@ function FirstAccountForm() {
         return;
       }
       toast.success("管理者帳號已建立");
-      const ok = await signIn(variables.data.username, variables.data.password);
+      const ok = await signIn(variables.username, variables.password);
       if (!ok) void router.invalidate();
     },
     onError: () => toast.error("建立帳號失敗，請稍後再試"),
@@ -158,7 +158,7 @@ function FirstAccountForm() {
       toast.error("兩次輸入的密碼不一致");
       return;
     }
-    mutation.mutate({ data: { username: name, password } });
+    mutation.mutate({ username: name, password });
   };
 
   return (

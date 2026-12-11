@@ -37,3 +37,5 @@ use the editor.
 - Username and link URL rules live in `src/lib/username.ts` and `src/lib/links.ts`, mirrored by CHECK constraints; change both together. Why: forms and database must agree.
 - One auth subscriber only: `AuthProvider` in `src/hooks/use-auth.tsx`, mounted in `__root.tsx`. Why: extra listeners thrash the router and cache.
 - User-facing copy is Traditional Chinese.
+- Accounts have no real email: sign-in maps the username to a synthetic address via `accountEmail()` in `src/lib/username.ts`, public sign-up is disabled, and accounts are created only by server functions in `src/lib/accounts.functions.ts`. Why: the owner wants username + password only with closed registration.
+- Roles live in `public.user_roles` and are checked with `has_role()`; the signup trigger makes the first account the admin. Why: the admin opens all other accounts.
