@@ -23,7 +23,7 @@ export const Route = createFileRoute("/_authenticated/accounts")({
     await context.queryClient.ensureQueryData(accountsQueryOptions);
   },
   head: () => ({
-    meta: [{ title: "帳號管理｜Linkhub" }, { name: "robots", content: "noindex" }],
+    meta: [{ title: "帳號管理｜LINKGO" }, { name: "robots", content: "noindex" }],
   }),
   component: AccountsPage,
   errorComponent: RouteError,

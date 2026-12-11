@@ -76,7 +76,7 @@
   --color-sidebar-ring: var(--sidebar-ring);
 }
 
-/* Linkhub look: warm paper, ink outlines, coral primary, hard offset shadows. */
+/* LINKGO look: warm paper, ink outlines, coral primary, hard offset shadows. */
 :root {
   --radius: 1rem;
   --background: oklch(0.972 0.018 85);

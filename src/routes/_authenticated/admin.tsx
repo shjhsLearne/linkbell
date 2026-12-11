@@ -22,7 +22,7 @@ export const Route = createFileRoute("/_authenticated/admin")({
     await context.queryClient.ensureQueryData(adminQueryOptions(context.user.id));
   },
   head: () => ({
-    meta: [{ title: "管理後台｜Linkhub" }, { name: "robots", content: "noindex" }],
+    meta: [{ title: "管理後台｜LINKGO" }, { name: "robots", content: "noindex" }],
   }),
   component: AdminPage,
   errorComponent: RouteError,

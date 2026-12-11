@@ -6,9 +6,9 @@ import { Button } from "@/components/ui/button";
 import { Wordmark } from "@/components/wordmark";
 import { useAuth } from "@/hooks/use-auth";
 
-const TITLE = "Linkhub｜一個連結，放進你的全部";
+const TITLE = "LINKGO｜一個連結，放進你的全部";
 const DESCRIPTION =
-  "Linkhub 讓你把所有重要連結整理成一個漂亮的個人頁面，一個網址就能分享全部。";
+  "LINKGO 讓你把所有重要連結整理成一個漂亮的個人頁面，一個網址就能分享全部。";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -74,7 +74,7 @@ function Index() {
               放進你的<span className="bg-primary px-2 text-primary-foreground">全部</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
-              Linkhub 把你想分享的每個網址整理成一頁。貼在社群簡介裡，訪客一點就能找到你的一切。
+              LINKGO 把你想分享的每個網址整理成一頁。貼在社群簡介裡，訪客一點就能找到你的一切。
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <Button asChild size="lg">

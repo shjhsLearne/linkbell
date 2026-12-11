@@ -23,10 +23,10 @@ export const Route = createFileRoute("/auth")({
   loader: () => getSetupState(),
   head: () => ({
     meta: [
-      { title: "登入｜Linkhub" },
-      { name: "description", content: "使用帳號與密碼登入 Linkhub，管理你的個人連結頁。" },
-      { property: "og:title", content: "登入｜Linkhub" },
-      { property: "og:description", content: "使用帳號與密碼登入 Linkhub，管理你的個人連結頁。" },
+      { title: "登入｜LINKGO" },
+      { name: "description", content: "使用帳號與密碼登入 LINKGO，管理你的個人連結頁。" },
+      { property: "og:title", content: "登入｜LINKGO" },
+      { property: "og:description", content: "使用帳號與密碼登入 LINKGO，管理你的個人連結頁。" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],

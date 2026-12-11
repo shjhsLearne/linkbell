@@ -20,11 +20,11 @@ export const Route = createFileRoute("/$username")({
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
-      return { meta: [{ title: "找不到頁面｜Linkhub" }, { name: "robots", content: "noindex" }] };
+      return { meta: [{ title: "找不到頁面｜LINKGO" }, { name: "robots", content: "noindex" }] };
     }
     const { profile } = loaderData;
     const name = profile.display_name.trim() || `@${profile.username}`;
-    const title = `${name}｜Linkhub`;
+    const title = `${name}｜LINKGO`;
     const description = profile.bio.trim() || `${name} 的所有連結都在這裡。`;
     const image = /^https:\/\//i.test(profile.avatar_url) ? profile.avatar_url : null;
     return {
@@ -70,7 +70,7 @@ function PublicBioPage() {
         </main>
         <footer className="pb-8 text-center text-xs text-muted-foreground">
           <Link to="/" className="font-bold underline-offset-4 hover:underline">
-            Linkhub
+            LINKGO
           </Link>{" "}
           個人連結頁
         </footer>
@@ -91,7 +91,7 @@ function BioNotFound() {
         </p>
         <div className="mt-6">
           <Button asChild>
-            <Link to="/">回到 Linkhub 首頁</Link>
+            <Link to="/">回到 LINKGO 首頁</Link>
           </Button>
         </div>
       </div>

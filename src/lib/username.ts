@@ -22,6 +22,7 @@ export function validateUsername(username: string): string | null {
 /**
  * Accounts sign in with a username and password only. The auth system still needs an
  * email-shaped identifier, so every account gets this one; it never receives mail.
+ * The domain is internal and must never change: existing accounts sign in with it.
  */
 export function accountEmail(username: string): string {
   return `${username}@linkhub.local`;
